@@ -1,0 +1,61 @@
+{
+  "best_model": "Logistic Regression",
+  "train_rows": 3395,
+  "test_rows": 849,
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        514,
+        66
+      ],
+      [
+        59,
+        210
+      ]
+    ],
+    "Random Forest": [
+      [
+        500,
+        80
+      ],
+      [
+        59,
+        210
+      ]
+    ],
+    "Gradient Boosting": [
+      [
+        500,
+        80
+      ],
+      [
+        57,
+        212
+      ]
+    ]
+  },
+  "importance": {
+    "age": 0.0211,
+    "admission_grade": 0.0004,
+    "previous_grade": 0.0,
+    "fees_paid": 0.0765,
+    "debtor": 0.0025,
+    "scholarship": 0.0091,
+    "subjects_enrolled": 0.0627,
+    "exams_taken": 0.0007,
+    "subjects_passed": 0.2785,
+    "average_grade": 0.0058
+  },
+  "typical": {
+    "age": 19.0,
+    "admission_grade": 63.2,
+    "previous_grade": 66.5,
+    "fees_paid": 1.0,
+    "debtor": 0.0,
+    "scholarship": 0.0,
+    "subjects_enrolled": 6.0,
+    "exams_taken": 8.0,
+    "subjects_passed": 6.0,
+    "average_grade": 64.0
+  }
+}

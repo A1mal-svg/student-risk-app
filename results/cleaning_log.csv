@@ -1,0 +1,13 @@
+Check,What we found,What we did,Rows left
+Load raw file,"4424 rows, 37 columns",Nothing yet,4424
+Column names,1 name with a hidden tab character,Removed the extra character,4424
+Empty cells,0 empty cells,Nothing to fix,4424
+Duplicate rows,0 duplicates,Nothing to fix,4424
+Choose columns,"36 features, many not suitable","Kept 10 features, the course and the outcome",4424
+Grade scales,"Portuguese grades, out of 20 and out of 200",Changed all of them to percentages,4424
+Category labels,"0 unknown course, outcome or yes/no labels",Nothing to fix,4424
+Group courses,17 Portuguese courses,"Grouped into 7 fields, for charts only",4424
+Hidden missing data,"180 students with 0 subjects, yet 75 of them graduated","Removed, because the zeros mean 'not recorded'",4244
+Impossible values,"0 rows, such as passing more subjects than taken",Nothing to fix,4244
+Unusual values,"For example, 225 students were older than 40","Kept, because they are real students",4244
+Make the target,"3 outcomes: Dropout, Enrolled, Graduate","Dropout = 1, the other two = 0",4244

@@ -1,0 +1,4 @@
+Model,CV F1,CV spread,Accuracy,Precision,Recall,F1,ROC-AUC
+Logistic Regression,0.753,0.019,0.853,0.761,0.781,0.771,0.906
+Random Forest,0.754,0.02,0.836,0.724,0.781,0.751,0.907
+Gradient Boosting,0.753,0.017,0.839,0.726,0.788,0.756,0.901
